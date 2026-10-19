@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** For a current alternative, see [Vision Agents](https://github.com/GetStream/Vision-Agents).
+
 ![Blog-BuildAI-VideoCalling-2400x1350px](https://github.com/user-attachments/assets/2b112203-9c90-4b28-9b28-a09bf01e4d9f)
 
 # Build an AI-powered video conferencing app with Next.js and AssemblyAI
